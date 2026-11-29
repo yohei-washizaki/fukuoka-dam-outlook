@@ -589,3 +589,13 @@ date,dam_id,dam_name,storage_pct,storage_m3,capacity_m3,change_m3,precip_mm,prec
 2026-11-28,sefuri,脊振ダム,33.5,1333000,3979000,,,,bodik_hourly
 2026-11-28,total,合計,48.04,37635000,78347000,,,,bodik_hourly
 2026-11-28,zuibaiji,瑞梅寺ダム,99.75,1217000,1220000,,,,bodik_hourly
+2026-11-29,egawa,江川ダム,27.2,6528000,24000000,,,,bodik_hourly
+2026-11-29,gokayama,五ケ山ダム,47.41,15030000,31700000,,,,bodik_hourly
+2026-11-29,inono,猪野ダム,57.29,2091000,3650000,,,,bodik_hourly
+2026-11-29,kubara,久原ダム,89.93,1313000,1460000,,,,bodik_hourly
+2026-11-29,magarifuchi,曲渕ダム,98.23,2326000,2368000,,,,bodik_hourly
+2026-11-29,minamihata,南畑ダム,62.52,3201000,5120000,,,,bodik_hourly
+2026-11-29,nagatani,長谷ダム,96.54,4682000,4850000,,,,bodik_hourly
+2026-11-29,sefuri,脊振ダム,33.73,1342000,3979000,,,,bodik_hourly
+2026-11-29,total,合計,48.14,37718000,78347000,,,,bodik_hourly
+2026-11-29,zuibaiji,瑞梅寺ダム,98.77,1205000,1220000,,,,bodik_hourly
