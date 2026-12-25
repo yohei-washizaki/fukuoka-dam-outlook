@@ -1,0 +1,215 @@
+{
+ "model": "scenario_norain",
+ "model_version": "1",
+ "issued_at": "2026-12-25T09:31:34+09:00",
+ "base_date": "2026-12-25",
+ "target": "storage_excl_reserve_m3",
+ "base_sources": "bodik_hourly",
+ "inputs_sha256": "4b68659540d3699b74803ec5bb9d60e53ea55013745d44b2fd4153c86ff722cf",
+ "inputs": {
+  "base_date": "2026-12-25",
+  "base_storage_m3": 47672000,
+  "base_excl_storage_m3": 30854000,
+  "reserve_m3": 16818000,
+  "reserve_date": "2026-12-24",
+  "reserve_source": "carried from 2026-12-24",
+  "capacity_m3": 55071000,
+  "incl_capacity_m3": 78347000,
+  "training_sha256": "4594f61c62d0f83bcccff81114fb908caa1fcc168aaea87161c1a9c6a9eaf343",
+  "slow_state_mm": 8.035,
+  "observed_rain_mm": {
+   "2026-12-22": 0.0,
+   "2026-12-23": 0.0,
+   "2026-12-24": 0.0
+  }
+ },
+ "params": {
+  "const_m3_per_day": -287777.3,
+  "quick_m3_per_mm": [
+   7444.7,
+   17160.3,
+   5747.3,
+   4423.5
+  ],
+  "slow_m3_per_mm": 25917.9,
+  "level_m3_per_day": -153983.8,
+  "level_source": "recent_residuals",
+  "level_days": 21,
+  "level_sigma_m3_per_day": 140650.4,
+  "training_days": 1546,
+  "training_first": "2022-04-02",
+  "training_last": "2026-12-24",
+  "slow_tau_days": 10.0,
+  "full_share": 0.93
+ },
+ "forecast": [
+  {
+   "date": "2026-12-26",
+   "horizon_days": 1,
+   "storage_m3": 30888450,
+   "storage_pct": 56.09
+  },
+  {
+   "date": "2026-12-27",
+   "horizon_days": 2,
+   "storage_m3": 30904968,
+   "storage_pct": 56.12
+  },
+  {
+   "date": "2026-12-28",
+   "horizon_days": 3,
+   "storage_m3": 30905261,
+   "storage_pct": 56.12
+  },
+  {
+   "date": "2026-12-29",
+   "horizon_days": 4,
+   "storage_m3": 30890873,
+   "storage_pct": 56.09
+  },
+  {
+   "date": "2026-12-30",
+   "horizon_days": 5,
+   "storage_m3": 30863200,
+   "storage_pct": 56.04
+  },
+  {
+   "date": "2026-12-31",
+   "horizon_days": 6,
+   "storage_m3": 30823507,
+   "storage_pct": 55.97
+  },
+  {
+   "date": "2027-01-01",
+   "horizon_days": 7,
+   "storage_m3": 30772938,
+   "storage_pct": 55.88
+  },
+  {
+   "date": "2027-01-02",
+   "horizon_days": 8,
+   "storage_m3": 30712528,
+   "storage_pct": 55.77
+  },
+  {
+   "date": "2027-01-03",
+   "horizon_days": 9,
+   "storage_m3": 30643213,
+   "storage_pct": 55.64
+  },
+  {
+   "date": "2027-01-04",
+   "horizon_days": 10,
+   "storage_m3": 30565840,
+   "storage_pct": 55.5
+  },
+  {
+   "date": "2027-01-05",
+   "horizon_days": 11,
+   "storage_m3": 30481178,
+   "storage_pct": 55.35
+  },
+  {
+   "date": "2027-01-06",
+   "horizon_days": 12,
+   "storage_m3": 30389918,
+   "storage_pct": 55.18
+  },
+  {
+   "date": "2027-01-07",
+   "horizon_days": 13,
+   "storage_m3": 30292689,
+   "storage_pct": 55.01
+  },
+  {
+   "date": "2027-01-08",
+   "horizon_days": 14,
+   "storage_m3": 30190060,
+   "storage_pct": 54.82
+  },
+  {
+   "date": "2027-01-09",
+   "horizon_days": 15,
+   "storage_m3": 30082543,
+   "storage_pct": 54.63
+  },
+  {
+   "date": "2027-01-10",
+   "horizon_days": 16,
+   "storage_m3": 29970605,
+   "storage_pct": 54.42
+  },
+  {
+   "date": "2027-01-11",
+   "horizon_days": 17,
+   "storage_m3": 29854665,
+   "storage_pct": 54.21
+  },
+  {
+   "date": "2027-01-12",
+   "horizon_days": 18,
+   "storage_m3": 29735105,
+   "storage_pct": 53.99
+  },
+  {
+   "date": "2027-01-13",
+   "horizon_days": 19,
+   "storage_m3": 29612269,
+   "storage_pct": 53.77
+  },
+  {
+   "date": "2027-01-14",
+   "horizon_days": 20,
+   "storage_m3": 29486469,
+   "storage_pct": 53.54
+  },
+  {
+   "date": "2027-01-15",
+   "horizon_days": 21,
+   "storage_m3": 29357987,
+   "storage_pct": 53.31
+  },
+  {
+   "date": "2027-01-16",
+   "horizon_days": 22,
+   "storage_m3": 29227079,
+   "storage_pct": 53.07
+  },
+  {
+   "date": "2027-01-17",
+   "horizon_days": 23,
+   "storage_m3": 29093974,
+   "storage_pct": 52.83
+  },
+  {
+   "date": "2027-01-18",
+   "horizon_days": 24,
+   "storage_m3": 28958882,
+   "storage_pct": 52.58
+  },
+  {
+   "date": "2027-01-19",
+   "horizon_days": 25,
+   "storage_m3": 28821993,
+   "storage_pct": 52.34
+  },
+  {
+   "date": "2027-01-20",
+   "horizon_days": 26,
+   "storage_m3": 28683477,
+   "storage_pct": 52.08
+  },
+  {
+   "date": "2027-01-21",
+   "horizon_days": 27,
+   "storage_m3": 28543489,
+   "storage_pct": 51.83
+  },
+  {
+   "date": "2027-01-22",
+   "horizon_days": 28,
+   "storage_m3": 28402169,
+   "storage_pct": 51.57
+  }
+ ]
+}
